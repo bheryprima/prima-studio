@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PRIMA STUDIO | Jasa Desain Poster</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #ffffff;
+      background: #080808;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 7%;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .logo {
+      color: #d4af37;
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin-left: 24px;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .hero {
+      display: flex;
+      min-height: 82vh;
+      align-items: center;
+      padding: 70px 7%;
+      background:
+        radial-gradient(circle at top right, #463813 0%, transparent 35%),
+        linear-gradient(135deg, #050505, #171717);
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .label {
+      color: #d4af37;
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      margin: 16px 0;
+      font-size: clamp(42px, 7vw, 82px);
+      line-height: 1.05;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #c8c8c8;
+      font-size: 19px;
+      line-height: 1.7;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .button-primary {
+      color: #101010;
+      background: #d4af37;
+    }
+
+    .button-secondary {
+      color: #ffffff;
+      border: 1px solid #ffffff;
+    }
+
+    section {
+      padding: 90px 7%;
+    }
+
+    .section-title {
+      max-width: 650px;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      margin: 10px 0;
+      font-size: 42px;
+    }
+
+    .section-title p {
+      color: #aaaaaa;
+    }
+
+    .services,
+    .prices {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      padding: 30px;
+      border: 1px solid #292929;
+      border-radius: 18px;
+      background: #121212;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 24px;
+    }
+
+    .card p,
+    .card li {
+      color: #bdbdbd;
+      line-height: 1.7;
+    }
+
+    .price {
+      margin: 12px 0;
+      color: #d4af37;
+      font-size: 34px;
+      font-weight: bold;
+    }
+
+    .featured {
+      border-color: #d4af37;
+      transform: translateY(-10px);
+    }
+
+    .contact {
+      text-align: center;
+      background: #d4af37;
+      color: #111111;
+    }
+
+    .contact h2 {
+      margin: 0 0 16px;
+      font-size: 44px;
+    }
+
+    .contact p {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      font-size: 18px;
+    }
+
+    .contact .button {
+      color: #ffffff;
+      background: #111111;
+    }
+
+    footer {
+      padding: 24px;
+      color: #888888;
+      text-align: center;
+      background: #030303;
+    }
+
+    @media (max-width: 800px) {
+      nav .menu {
+        display: none;
+      }
+
+      .services,
+      .prices {
+        grid-template-columns: 1fr;
+      }
+
+      .featured {
+        transform: none;
+      }
+
+      h1 {
+        font-size: 48px;
+      }
+
+      .button {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">PRIMA STUDIO</div>
+
+    <div class="menu">
+      <a href="#layanan">Layanan</a>
+      <a href="#harga">Harga</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div class="label">JASA DESAIN DIGITAL</div>
+
+      <h1>
+        Desain menarik untuk membantu usaha Anda tampil lebih profesional.
+      </h1>
+
+      <p>
+        PRIMA STUDIO melayani pembuatan poster promosi,
+        desain kuliner, konten media sosial, logo,
+        dan kebutuhan visual untuk UMKM maupun lembaga.
+      </p>
+
+      <div class="buttons">
+        <a
+          class="button button-primary"
+          href="https://wa.me/6287891968355?text=Assalamu%27alaikum%2C%20saya%20ingin%20memesan%20desain%20di%20PRIMA%20STUDIO."
+          target="_blank"
+        >
+          Pesan via WhatsApp
+        </a>
+
+        <a class="button button-secondary" href="#harga">
+          Lihat Harga
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section id="layanan">
+    <div class="section-title">
+      <div class="label">LAYANAN</div>
+      <h2>Solusi desain untuk kebutuhan promosi</h2>
+      <p>
+        Desain dibuat sesuai kebutuhan usaha dan siap digunakan
+        untuk WhatsApp, Instagram, serta media promosi lainnya.
+      </p>
+    </div>
+
+    <div class="services">
+      <div class="card">
+        <h3>Poster Promosi</h3>
+        <p>
+          Desain poster untuk diskon, promo produk,
+          pembukaan usaha, dan kebutuhan penjualan.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Poster Kuliner</h3>
+        <p>
+          Visual makanan dan minuman yang menarik,
+          jelas, dan menggugah selera pelanggan.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Konten Media Sosial</h3>
+        <p>
+          Desain untuk katalog WhatsApp, status,
+          Instagram, dan promosi digital.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="harga">
+    <div class="section-title">
+      <div class="label">PAKET HARGA</div>
+      <h2>Pilih paket sesuai kebutuhan</h2>
+    </div>
+
+    <div class="prices">
+      <div class="card">
+        <h3>Premium</h3>
+        <div class="price">Rp10.000</div>
+
+        <ul>
+          <li>1 desain poster</li>
+          <li>File PNG</li>
+          <li>Siap digunakan untuk promosi</li>
+        </ul>
+      </div>
+
+      <div class="card featured">
+        <h3>Paket 3 Poster</h3>
+        <div class="price">Rp25.000</div>
+
+        <ul>
+          <li>3 desain poster</li>
+          <li>File PNG</li>
+          <li>Desain variatif</li>
+          <li>Paling hemat</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Luxury</h3>
+        <div class="price">Rp20.000</div>
+
+        <ul>
+          <li>1 desain luxury</li>
+          <li>File PNG</li>
+          <li>Tampilan lebih eksklusif</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="kontak">
+    <h2>Siap membuat promosi lebih menarik?</h2>
+
+    <p>
+      Hubungi PRIMA STUDIO dan sampaikan kebutuhan desain Anda.
+    </p>
+
+    <a
+      class="button"
+      href="https://wa.me/6287891968355?text=Assalamu%27alaikum%2C%20saya%20ingin%20konsultasi%20desain%20di%20PRIMA%20STUDIO."
+      target="_blank"
+    >
+      Hubungi WhatsApp
+    </a>
+  </section>
+
+  <footer>
+    © 2026 PRIMA STUDIO — Kreatif, profesional, dan terjangkau.
+  </footer>
+
+</body>
+</html>
